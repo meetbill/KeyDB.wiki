@@ -6,5 +6,7 @@ make: *** [Makefile:6: all] Error 2
 ```
 
 ```
+C++11 Support in GCC 4.8
+
 更新 gcc 4.6.3 ==> gcc 4.8.3
 ```
